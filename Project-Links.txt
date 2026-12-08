@@ -6,4 +6,6 @@ Local file: gameplay.mp4
 
 GAME AND SOURCE CODE ON GITHUB
 https://github.com/mateop0562-byte/neon-maze-runner
+PLAY THE GAME ONLINE
+https://mateop0562-byte.github.io/neon-maze-runner/
 Open index.html to play locally.

@@ -5,6 +5,7 @@ A tiny, self-contained browser arcade game built with HTML Canvas and plain Java
 ## Links
 
 - GitHub repository: https://github.com/mateop0562-byte/neon-maze-runner
+- Play online: https://mateop0562-byte.github.io/neon-maze-runner/
 - Gameplay clip: https://github.com/mateop0562-byte/neon-maze-runner/blob/main/gameplay.mp4
 
 ## Play
