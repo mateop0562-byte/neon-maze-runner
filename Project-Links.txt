@@ -1,0 +1,9 @@
+NEON MAZE RUNNER
+
+GAMEPLAY VIDEO
+https://github.com/mateop0562-byte/neon-maze-runner/blob/main/gameplay.mp4
+Local file: gameplay.mp4
+
+GAME AND SOURCE CODE ON GITHUB
+https://github.com/mateop0562-byte/neon-maze-runner
+Open index.html to play locally.

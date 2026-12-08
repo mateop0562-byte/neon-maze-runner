@@ -1,0 +1,49 @@
+:root { color-scheme: dark; --ink: #edf7fa; --muted: #748895; --mint: #61f2ce; --panel: #0b1923; }
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; background: radial-gradient(ellipse at 50% -5%, #17313d 0, #0b1923 38%, #071019 76%); color: var(--ink); font-family: 'Space Grotesk', ui-sans-serif, system-ui, sans-serif; display: grid; place-items: center; padding: 28px 18px 20px; }
+.shell { width: min(100%, 1000px); }
+.masthead { display: flex; align-items: center; gap: 14px; margin: 0 4px 18px; }
+.brand-mark { width: 42px; height: 42px; border: 1px solid #31515b; background: #0c2029; border-radius: 13px; display: grid; place-content: center; grid-template-columns: repeat(3, 4px); gap: 4px; transform: rotate(-4deg); }
+.brand-mark span { width: 4px; height: 18px; border-radius: 4px; background: #62f2ce; box-shadow: 0 0 10px #47d8c2; }
+.brand-mark span:nth-child(2) { height: 27px; margin-top: -4px; background: #f8bd6d; box-shadow: 0 0 10px #f4a855; }
+.brand-mark span:nth-child(3) { height: 12px; margin-top: 3px; }
+.eyebrow { margin: 0 0 2px; font: 10px 'DM Mono', monospace; text-transform: uppercase; letter-spacing: .19em; color: #6e939e; }
+h1 { margin: 0; font-weight: 600; font-size: clamp(21px, 4vw, 29px); letter-spacing: -.045em; }
+.build-tag { margin-left: auto; font: 10px 'DM Mono', monospace; letter-spacing: .1em; color: #738992; padding: 9px 11px; border: 1px solid #243943; border-radius: 7px; background: #0c1820; }
+.build-tag b { color: var(--mint); font-weight: 500; margin-left: 5px; }
+.game-frame { border: 1px solid #29424e; border-radius: 16px; overflow: hidden; background: #07111a; box-shadow: 0 25px 80px #0008, 0 0 0 5px #ffffff04; }
+.canvas-wrap { position: relative; line-height: 0; background: #091720; }
+canvas { display: block; width: 100%; height: auto; }
+.toolbar { display: flex; align-items: center; justify-content: space-between; min-height: 57px; padding: 0 20px; border-top: 1px solid #1b323d; background: linear-gradient(90deg, #0b1922, #0c1b25); }
+.level-readout, .stats, .stat { display: flex; align-items: center; }
+.level-readout { gap: 10px; font-size: 13px; font-weight: 600; }
+.status-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--mint); box-shadow: 0 0 10px var(--mint); }
+.level-index { margin-left: 4px; color: #718793; font: 10px 'DM Mono', monospace; letter-spacing: .09em; }
+.stats { gap: 20px; }
+.stat { gap: 7px; color: #b9c9cf; font: 12px 'DM Mono', monospace; }
+.stat-icon { font-size: 15px; line-height: 1; }
+.shard-icon { color: #f8c36c; text-shadow: 0 0 8px #f6b6539e; }
+.heart-icon { color: #ff7186; text-shadow: 0 0 8px #ff546c77; }
+.sound-button { border: 1px solid #29414b; color: #a8bbc2; background: #0d1d26; padding: 7px 10px; border-radius: 7px; font: 11px 'DM Mono', monospace; cursor: pointer; }
+.sound-button:hover, .demo-button:hover { border-color: #5adfc6; color: #e8fffa; }
+.below-game { display: flex; align-items: center; gap: 16px; padding: 16px 4px 0; }
+.instructions { display: flex; align-items: center; gap: 4px; color: #9aabb1; font-size: 11px; white-space: nowrap; }
+.keycap { min-width: 20px; height: 20px; display: grid; place-items: center; padding: 0 4px; border: 1px solid #324651; border-radius: 5px; background: #12212b; color: #d5e4e7; font: 10px 'DM Mono', monospace; box-shadow: 0 2px 0 #0005; }
+.or { margin: 0 3px; color: #687c85; }
+.objective { margin-left: auto; color: #91a4aa; font-size: 12px; white-space: nowrap; }
+.objective-star { color: #f6c76f; margin-right: 3px; }
+.demo-button { border: 1px solid #35545c; border-radius: 7px; padding: 9px 12px; color: #bdece2; background: #10242a; cursor: pointer; white-space: nowrap; font: 11px 'DM Mono', monospace; transition: .16s ease; }
+.credit { text-align: center; color: #52656e; font: 10px 'DM Mono', monospace; letter-spacing: .025em; margin: 19px 0 0; }
+.screen-reader { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0); }
+@media (max-width: 700px) {
+  body { padding: 16px 10px; }
+  .build-tag { display: none; }
+  .toolbar { padding: 0 12px; }
+  .stats { gap: 11px; }
+  .sound-button span { display: none; }
+  .below-game { flex-wrap: wrap; gap: 12px; }
+  .instructions { order: 1; }
+  .objective { order: 2; margin-left: auto; }
+  .demo-button { order: 3; width: 100%; }
+  .level-index { display: none; }
+}

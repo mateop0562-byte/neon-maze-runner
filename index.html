@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#07131d">
+  <meta name="description" content="A tiny neon maze adventure. Collect every shard, outsmart the sentries, and find the exit.">
+  <title>Neon Maze Runner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="masthead">
+      <div class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></div>
+      <div>
+        <p class="eyebrow">A tiny arcade adventure</p>
+        <h1>Neon Maze Runner</h1>
+      </div>
+      <div class="build-tag">MAZE SYSTEMS <b>ONLINE</b></div>
+    </header>
+
+    <section class="game-frame" aria-label="Neon Maze Runner game">
+      <div class="canvas-wrap">
+        <canvas id="game" width="960" height="620" aria-label="Neon maze game. Use arrow keys or WASD to move."></canvas>
+        <div class="screen-reader" id="announcement" aria-live="polite"></div>
+      </div>
+      <div class="toolbar">
+        <div class="level-readout"><span class="status-dot"></span><span id="level-name">Training Cell</span><span class="level-index" id="level-index">01 / 03</span></div>
+        <div class="stats">
+          <div class="stat"><span class="stat-icon shard-icon">◆</span><span id="shard-count">0 / 2</span></div>
+          <div class="stat"><span class="stat-icon heart-icon">♥</span><span id="life-count">3</span></div>
+          <button class="sound-button" id="sound-toggle" type="button" aria-label="Toggle sound">♫ <span>Sound on</span></button>
+        </div>
+      </div>
+    </section>
+
+    <footer class="below-game">
+      <div class="instructions"><span class="keycap">W</span><span class="keycap">A</span><span class="keycap">S</span><span class="keycap">D</span><span class="or">or</span><span class="keycap">↑</span><span class="keycap">←</span><span class="keycap">↓</span><span class="keycap">→</span><span>to move</span></div>
+      <div class="objective"><span class="objective-star">✦</span> Collect every shard. Reach the gate.</div>
+      <button class="demo-button" id="demo-button" type="button">▶ &nbsp;Watch a quick run</button>
+    </footer>
+    <p class="credit">Built with HTML Canvas &nbsp;·&nbsp; Drawn in code, sounds made in the browser</p>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
